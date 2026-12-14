@@ -1,0 +1,26 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:36d64dbba088e82d4c958cab8e4707b0a74e380a1c24d1093393b1656227ae48",
+      "effects": [
+        "write"
+      ],
+      "id": "work/plan/command/refresh",
+      "name": "work/plan/command/refresh",
+      "source_id": "CONNECTOR_CONTRACTS",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_view/contracts.json",
+      "uri": "connector://work/plan/command/refresh"
+    }
+  ],
+  "entry_count": 1,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CONNECTOR_CONTRACTS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_view/connector.registry.policy",
+  "spec_sha256": "sha256:e854692d010e05b2244d51f3ee3bfc3edacc559c5c23e025ac849ab3b2e1e5aa",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
